@@ -1,3 +1,27 @@
 {
-    "name": "Farrux"
+    "latitude": 41.25,
+    "longitude": 69.25,
+    "generationtime_ms": 0.0680685043334961,
+    "utc_offset_seconds": 0,
+    "timezone": "GMT",
+    "timezone_abbreviation": "GMT",
+    "elevation": 461.0,
+    "current_weather_units": {
+        "time": "iso8601",
+        "interval": "seconds",
+        "temperature": "\u00b0C",
+        "windspeed": "km/h",
+        "winddirection": "\u00b0",
+        "is_day": "",
+        "weathercode": "wmo code"
+    },
+    "current_weather": {
+        "time": "2026-01-04T16:45",
+        "interval": 900,
+        "temperature": 1.4,
+        "windspeed": 4.3,
+        "winddirection": 318,
+        "is_day": 0,
+        "weathercode": 3
+    }
 }
